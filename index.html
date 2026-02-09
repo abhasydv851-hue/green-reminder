@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Green Reminder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>🌿 Green Reminder</h1>
+    <p class="tagline">Smart Indoor Plant Care</p>
+
+    <input type="text" id="plantName" placeholder="🌱 Plant Name">
+
+    <select id="plantType">
+      <option value="">🌼 Plant Type</option>
+      <option value="Succulent">Succulent</option>
+      <option value="Flower">Flower</option>
+      <option value="Leafy">Leafy Indoor Plant</option>
+    </select>
+
+    <input type="number" id="waterDays" placeholder="💧 Water every (days)">
+
+    <select id="sunlight">
+      <option value="">☀ Sunlight Required</option>
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+
+    <button onclick="addPlant()">➕ Add Plant</button>
+
+    <div id="plantList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
